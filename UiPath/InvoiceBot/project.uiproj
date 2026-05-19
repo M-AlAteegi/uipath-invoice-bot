@@ -1,0 +1,6 @@
+{
+  "Name": "InvoiceBot",
+  "ProjectType": "Process",
+  "Description": "Blank ProcessAutomated invoice data extraction and Excel reporting bot",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "InvoiceBot",
+  "projectId": "7962de28-ed86-46cc-bd86-3d52226fe212",
+  "description": "Blank ProcessAutomated invoice data extraction and Excel reporting bot",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.AppleNumbers.Activities": "[1.0.2]",
+    "UiPath.DocumentUnderstanding.ML.Activities": "[1.36.3]",
+    "UiPath.Excel.Activities": "[2.11.3]",
+    "UiPath.IntegrationService.Activities": "[1.26.0]",
+    "UiPath.Mail.Activities": "[2.8.10]",
+    "UiPath.PDF.Activities": "[3.25.2]",
+    "UiPath.System.Activities": "[26.2.6]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "26.0.193.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "e46d14cc-d2d9-469f-ac5a-e4aedd54a1f4",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}
