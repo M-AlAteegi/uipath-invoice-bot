@@ -18,3 +18,6 @@ UiPath/InvoiceBot/.tmh/
 
 # Font files (large binaries)
 Scripts/*.ttf
+
+# Demo video (too large for GitHub)
+*.mp4
