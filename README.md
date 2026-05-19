@@ -59,7 +59,7 @@ An RPA bot built in **UiPath Studio** that:
 
 ## Demo
 
-▶️ [Watch the bot in action](./bot_in_action_demo.mp4)
+▶️ [Watch the bot in action on YouTube](https://youtu.be/kfVrCwo4u1w) 
 
 The demo shows the bot processing **50 real-format vendor invoices** (ZATCA-compliant layout, Arabic/English bilingual, SAR amounts with 15% VAT) plus **3 intentionally corrupted files** to demonstrate live error handling and recovery.
 
@@ -215,6 +215,9 @@ After a full run against 53 invoices:
 
 ## Author
 
-**Mohammed** — AI & Automation Graduate  
+**Mohammed Al-Ateegi** — AI & Automation Graduate  
 Passionate about intelligent process automation, agentic AI, and enterprise RPA.  
-[LinkedIn](#) · [GitHub](#)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed%20Al--Ateegi-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohammed-alateegi-2853b3248/)
+[![GitHub](https://img.shields.io/badge/GitHub-M--AlAteegi-181717?style=flat&logo=github)](https://github.com/M-AlAteegi)
+[![Email](https://img.shields.io/badge/Email-m7mdateegi%40gmail.com-D14836?style=flat&logo=gmail)](mailto:m7mdateegi@gmail.com)
